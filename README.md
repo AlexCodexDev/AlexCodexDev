@@ -41,11 +41,8 @@
 ### Support Me
 <a href="https://trakteer.id/alex_codex/tip" target="_blank">
   <img
-    src="https://edge-cdn.trakteer.id/images/mix/trakteer-icon.png"
-    alt="Trakteer"
-    width="40"
-    height="40"
-    align="middle"
+    src="https://img.shields.io/badge/Trakteer%20Me-C02031?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTggMmg4djNoM3YzSDVWNWgzek02IDloMTJsLTEgMTJIN3oiLz48cGF0aCBmaWxsPSIjQzAyMDMxIiBkPSJNMTIgMThzLTQuNy0yLjktNC43LTYuMUEyLjcgMi43IDAgMCAxIDEyIDEwLjRhMi43IDIuNyAwIDAgMSA0LjcgMS41QzE2LjcgMTUuMSAxMiAxOCAxMiAxOHoiLz48L3N2Zz4%3D"
+    alt="Trakteer Me"
+    height="35"
   />
-  <strong>Trakteer Me</strong>
 </a>
