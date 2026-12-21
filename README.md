@@ -39,5 +39,13 @@
 <p align="left"> <a href="https://www.github.com/AkatsukiYori" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.instagram.com/alexcodexdev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="www.linkedin.com/in/alex-codex-7abbb7406" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a></p>
 
 ### Support Me
-
-<a href="https://trakteer.id/alex_codex/tip" target="_blank"><img src="https://edge-cdn.trakteer.id/images/mix/trakteer-icon.png" alt="Support me on Trakteer" width="200" /></a>
+<a href="https://trakteer.id/alex_codex/tip" target="_blank">
+  <img
+    src="https://edge-cdn.trakteer.id/images/mix/trakteer-icon.png"
+    alt="Trakteer"
+    width="40"
+    height="40"
+    align="middle"
+  />
+  <strong>Trakteer Me</strong>
+</a>
