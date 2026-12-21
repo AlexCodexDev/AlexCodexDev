@@ -14,19 +14,16 @@
 ## Here is tools I know and use 🛠
 <a href="https://github.com/AlexCodexDev"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexCodexDev&langs_count=10&theme=transparent" align="right"></a>
 
-![Javascript](https://img.shields.io/badge/-Javascript-2f1a47?style=flat&logo=javascript)&nbsp;
-<!-- ![PHP](https://img.shields.io/badge/-PHP-2f1a47?style=flat&logo=php)&nbsp; -->
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)&nbsp;
+![ExpressJS](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat&logo=express&logoColor=white)&nbsp;
+![Shadcn](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logo=shadcnui&logoColor=white)&nbsp;
+![JavaScript](https://img.shields.io/badge/-Javascript-2f1a47?style=flat&logo=javascript)&nbsp;
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)&nbsp;
+
 ![HTML](https://img.shields.io/badge/-HTML-2f1a47?style=flat&logo=HTML5)&nbsp;
 ![CSS](https://img.shields.io/badge/-CSS-2f1a47?style=flat&logo=CSS3)&nbsp;
-<!-- ![jQuery](https://img.shields.io/badge/-jQuery-2f1a47?style=flat&logo=jQuery)&nbsp; -->
-
-<!-- ![Laravel](https://img.shields.io/badge/-Laravel-2f1a47?style=flat&logo=Laravel)&nbsp; -->
-<!-- ![Composer](https://img.shields.io/badge/-Composer-2f1a47?style=flat&logo=Composer)&nbsp; -->
 ![MySQL](https://img.shields.io/badge/-MySQL-2f1a47?style=flat&logo=MySQL)&nbsp;
 ![Laragon](https://img.shields.io/badge/-Laragon-2f1a47?style=flat&logo=Laragon)&nbsp;
-
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-2f1a47?style=flat&logo=Bootstrap)&nbsp;
-![Material%20Design%20Icons](https://img.shields.io/badge/-Material%20Design%20Icons-2f1a47?style=flat&logo=Material%20Design%20Icons)&nbsp;
 
 ![Git](https://img.shields.io/badge/-Git-2f1a47?style=flat&logo=Git)&nbsp;
 ![GitHub](https://img.shields.io/badge/-GitHub-2f1a47?style=flat&logo=GitHub)&nbsp;
