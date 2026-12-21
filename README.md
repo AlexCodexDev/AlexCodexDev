@@ -40,4 +40,4 @@
 
 ### Support Me
 
-<a href="https://www.buymeacoffee.com/AlexanderThen" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200" /></a>
+<a href="https://trakteer.id/alex_codex/tip" target="_blank"><img src="https://new.trakteer.id/_assets/v11/6a76cd997cdf0602909f0a12bff4fdf2f201cc4a.svg" alt="Support me on Trakteer" width="200" /></a>
