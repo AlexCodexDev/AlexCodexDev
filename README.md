@@ -40,4 +40,4 @@
 
 ### Support Me
 
-<a href="https://trakteer.id/alex_codex/tip" target="_blank"><img src="https://new.trakteer.id/_assets/v11/6a76cd997cdf0602909f0a12bff4fdf2f201cc4a.svg" alt="Support me on Trakteer" width="200" /></a>
+<a href="https://trakteer.id/alex_codex/tip" target="_blank"><img src="https://edge-cdn.trakteer.id/images/mix/trakteer-icon.png" alt="Support me on Trakteer" width="200" /></a>
