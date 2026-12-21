@@ -25,6 +25,7 @@
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-2f1a47?style=flat&logo=PostgreSQL)&nbsp;
 
 ![shadcn](https://img.shields.io/badge/-shadcn-2f1a47?style=flat&logo=shadcnui)&nbsp;
+![Chakra UI](https://img.shields.io/badge/-Chakra%20UI-2f1a47?style=flat&logo=ChakraUI)&nbsp;
 ![Laragon](https://img.shields.io/badge/-Laragon-2f1a47?style=flat&logo=Laragon)&nbsp;
 ![Docker](https://img.shields.io/badge/-Docker-2f1a47?style=flat&logo=Docker)&nbsp;
 
