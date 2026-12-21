@@ -14,11 +14,11 @@
 ## Here is tools I know and use 🛠
 <a href="https://github.com/AlexCodexDev"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlexCodexDev&langs_count=10&theme=transparent" align="right"></a>
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)&nbsp;
-![ExpressJS](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat&logo=express&logoColor=white)&nbsp;
-![Shadcn](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logo=shadcnui&logoColor=white)&nbsp;
+![React](https://img.shields.io/badge/-React-2f1a47?style=flat&logo=React)&nbsp;
+![ExpressJS](https://img.shields.io/badge/-ExpressJS-2f1a47?style=flat&logo=Express)&nbsp;
+![shadcn](https://img.shields.io/badge/-shadcn-2f1a47?style=flat&logo=shadcnui)&nbsp;
 ![JavaScript](https://img.shields.io/badge/-Javascript-2f1a47?style=flat&logo=javascript)&nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)&nbsp;
+![TypeScript](https://img.shields.io/badge/-TypeScript-2f1a47?style=flat&logo=TypeScript)&nbsp;
 
 ![HTML](https://img.shields.io/badge/-HTML-2f1a47?style=flat&logo=HTML5)&nbsp;
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)&nbsp;
@@ -28,7 +28,7 @@
 ![Git](https://img.shields.io/badge/-Git-2f1a47?style=flat&logo=Git)&nbsp;
 ![GitHub](https://img.shields.io/badge/-GitHub-2f1a47?style=flat&logo=GitHub)&nbsp;
 
-![Visual%20Studio%20Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)&nbsp;
+![Visual Studio Code](https://img.shields.io/badge/-VS%20Code-2f1a47?style=flat&logo=VisualStudioCode)&nbsp;
 ![Postman](https://img.shields.io/badge/-Postman-2f1a47?style=flat&logo=Postman)&nbsp;
 ![Figma](https://img.shields.io/badge/-Figma-2f1a47?style=flat&logo=Figma)&nbsp;
 
