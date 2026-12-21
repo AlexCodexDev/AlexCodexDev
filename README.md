@@ -16,14 +16,17 @@
 
 ![React](https://img.shields.io/badge/-React-2f1a47?style=flat&logo=React)&nbsp;
 ![ExpressJS](https://img.shields.io/badge/-ExpressJS-2f1a47?style=flat&logo=Express)&nbsp;
-![shadcn](https://img.shields.io/badge/-shadcn-2f1a47?style=flat&logo=shadcnui)&nbsp;
+![HTML](https://img.shields.io/badge/-HTML-2f1a47?style=flat&logo=HTML5)&nbsp;
+![CSS](https://img.shields.io/badge/-CSS-2f1a47?style=flat&logo=css3&logoColor=white)&nbsp;
 ![JavaScript](https://img.shields.io/badge/-Javascript-2f1a47?style=flat&logo=javascript)&nbsp;
 ![TypeScript](https://img.shields.io/badge/-TypeScript-2f1a47?style=flat&logo=TypeScript)&nbsp;
 
-![HTML](https://img.shields.io/badge/-HTML-2f1a47?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-2f1a47?style=flat&logo=css3&logoColor=white)&nbsp;
 ![MySQL](https://img.shields.io/badge/-MySQL-2f1a47?style=flat&logo=MySQL)&nbsp;
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-2f1a47?style=flat&logo=PostgreSQL)&nbsp;
+
+![shadcn](https://img.shields.io/badge/-shadcn-2f1a47?style=flat&logo=shadcnui)&nbsp;
 ![Laragon](https://img.shields.io/badge/-Laragon-2f1a47?style=flat&logo=Laragon)&nbsp;
+![Docker](https://img.shields.io/badge/-Docker-2f1a47?style=flat&logo=Docker)&nbsp;
 
 ![Git](https://img.shields.io/badge/-Git-2f1a47?style=flat&logo=Git)&nbsp;
 ![GitHub](https://img.shields.io/badge/-GitHub-2f1a47?style=flat&logo=GitHub)&nbsp;
