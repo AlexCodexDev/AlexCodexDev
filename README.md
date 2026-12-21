@@ -18,17 +18,17 @@
 ![ExpressJS](https://img.shields.io/badge/Express.js-%23404d59.svg?style=flat&logo=express&logoColor=white)&nbsp;
 ![Shadcn](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&logo=shadcnui&logoColor=white)&nbsp;
 ![JavaScript](https://img.shields.io/badge/-Javascript-2f1a47?style=flat&logo=javascript)&nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)&nbsp;
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)&nbsp;
 
 ![HTML](https://img.shields.io/badge/-HTML-2f1a47?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-2f1a47?style=flat&logo=CSS3)&nbsp;
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)&nbsp;
 ![MySQL](https://img.shields.io/badge/-MySQL-2f1a47?style=flat&logo=MySQL)&nbsp;
 ![Laragon](https://img.shields.io/badge/-Laragon-2f1a47?style=flat&logo=Laragon)&nbsp;
 
 ![Git](https://img.shields.io/badge/-Git-2f1a47?style=flat&logo=Git)&nbsp;
 ![GitHub](https://img.shields.io/badge/-GitHub-2f1a47?style=flat&logo=GitHub)&nbsp;
 
-![Visual%20Studio%20Code](https://img.shields.io/badge/-Visual%20Studio%20Code-2f1a47?style=flat&logo=Visual%20Studio%20Code)&nbsp;
+![Visual%20Studio%20Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)&nbsp;
 ![Postman](https://img.shields.io/badge/-Postman-2f1a47?style=flat&logo=Postman)&nbsp;
 ![Figma](https://img.shields.io/badge/-Figma-2f1a47?style=flat&logo=Figma)&nbsp;
 
